@@ -1,47 +1,32 @@
-# Customer Churn Intelligence
+# Customer Churn Intelligence & Retention System
 
-An end-to-end project that predicts which customers are likely to churn, explains why, and recommends actions to retain them.
+This is our project on customer churn. We used the IBM Telco dataset, which has 7,043 customers, and 26.5% of them left. We chose churn because we thought it would be a nice project to work on.
 
-## Project Structure
-
-| Folder | Purpose |
+## Contents
+| Folder or file | What is inside |
 |---|---|
-| `data/` | `raw/` original data (not tracked), `processed/` cleaned data (not tracked) |
-| `sql/` | Schema, analysis queries, and views |
-| `notebooks/` | Cleaning, EDA, and model experiments |
-| `src/` | Reusable pipeline, feature, training, evaluation, explanation, recommendation, and optimization code |
-| `dashboard/` | Streamlit dashboard (`app.py`) |
-| `tests/` | Unit tests |
-| `reports/` | Generated figures and outputs |
-| `models/` | Saved models (not tracked) |
-| `docs/` | Project documentation, see [docs/README.md](docs/README.md) |
+| `Business_Problem_and_Data_Dictionary.docx` | Business problem definition and data dictionary |
+| `1_SQL` | SQL scripts and database backup |
+| `2_Cleaning_and_Analysis` | Cleaning and analysis notebook, raw and clean data |
+| `3_Machine_Learning` | ML pipeline and model comparison notebook, PDF, saved model, predictions |
+| `4_Dashboard` | Power BI dashboard |
+| `5_Report` | Final business report |
 
-## Getting Started
+## Key findings
+- Month-to-month customers churn at 42.7%, two-year contract customers at 2.8%.
+- Churn is 47.4% in the first 12 months.
+- Electronic check users churn at 45.3%, fiber optic customers at 41.9%.
+- Random Forest was selected: F1 0.636, recall 0.751, ROC-AUC 0.854.
 
-```bash
-git clone https://github.com/9odot/customer-churn-intelligence.git
-cd customer-churn-intelligence
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-Place the raw dataset in `data/raw/` (it is git-ignored), then run the notebooks in order:
-
-1. `01_data_cleaning.ipynb`
-2. `02_eda.ipynb`
-3. `03_model_experiments.ipynb`
-
-Run the dashboard:
-
-```bash
-streamlit run dashboard/app.py
-```
-
-## Documentation
-
-All project documents live in [`docs/`](docs/README.md).
+## How to run
+Open a notebook inside its own folder and choose Restart & Run All. Each folder already holds the data its notebook needs.
 
 ## Team
-
-- 9odot
+| Member | Name | Work |
+|---|---|---|
+| 1 | Shahd Mohsen | SQL database and queries |
+| 2 | Menna Shemela | Data cleaning |
+| 3 | Jana | Exploratory analysis and findings |
+| 4 | Nasr Yousef | Data preparation, Logistic Regression and Decision Tree |
+| 5 | Muhammed Massoud | Random Forest, XGBoost and churn risk predictions |
+| 6 | Mariz Emad | Power BI dashboard |
